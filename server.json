@@ -3,12 +3,25 @@
   "name": "com.plantaelight/lights",
   "title": "PlantaeLight",
   "description": "Control PlantaeLight grow lights: switch, dim, set colours, check grow progress, run recipes.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://manual.plantaelight.com/#ai-assistants",
+  "repository": {
+    "url": "https://github.com/plantaelight/mcp-connector",
+    "source": "github"
+  },
   "icons": [
-    {"src": "https://mcp.plantaelight.com/oauth/assets/logo.png", "mimeType": "image/png", "sizes": ["152x152"]}
+    {
+      "src": "https://mcp.plantaelight.com/oauth/assets/logo.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "152x152"
+      ]
+    }
   ],
   "remotes": [
-    {"type": "streamable-http", "url": "https://mcp.plantaelight.com/"}
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.plantaelight.com/"
+    }
   ]
 }
