@@ -1,0 +1,13 @@
+{
+  "name": "plantaelight",
+  "version": "1.0.1",
+  "description": "Control PlantaeLight grow lights: switch, dim, set colour channels, check grow progress, run recipes. Remote server, OAuth sign-in, needs PlantaeLight Pro.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "plantaelight": {
+      "url": "https://mcp.plantaelight.com/",
+      "type": "http",
+      "oauth": { "enabled": true }
+    }
+  }
+}

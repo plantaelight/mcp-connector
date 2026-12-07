@@ -64,7 +64,13 @@ ChatGPT only lets custom servers switch or dim lights on Business, Enterprise an
 
 ## Gemini CLI
 
-Run `gemini mcp add --transport http plantaelight https://mcp.plantaelight.com`, start Gemini CLI and run `/mcp auth plantaelight` to sign in.
+Install the extension (this repository):
+
+```bash
+gemini extensions install https://github.com/plantaelight/mcp-connector
+```
+
+Then start Gemini CLI and run `/mcp auth plantaelight` to sign in. Without the extension: `gemini mcp add --transport http plantaelight https://mcp.plantaelight.com`.
 
 ## Cursor and VS Code
 
